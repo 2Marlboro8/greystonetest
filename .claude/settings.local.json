@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem *)",
+      "PowerShell(winget *)",
+      "PowerShell(New-ItemProperty *)",
+      "Read(//c/Users/рз/.claude/plugins/cache/ui-ux-pro-max-skill/ui-ux-pro-max/2.5.0/.claude/skills/ui-ux-pro-max/**)",
+      "Bash(python scripts/search.py \"construction industrial engineering contractor premium professional trust\" --design-system)",
+      "PowerShell(py *)",
+      "mcp__claude_ai_Higgsfield__generate_image",
+      "mcp__claude_ai_Higgsfield__job_status",
+      "PowerShell($u=\"https://d8j0ntlcm91z4.cloudfront.net/user_3F363aE0KaxU9jgjOymJiIwVzIP/hf_20260613_141348_571d7226-e0f8-4089-b3be-72aefa4ab20c.png\"; $out=\"C:\\\\Users\\\\рз\\\\Downloads\\\\greystone-new\\\\assets\\\\img\\\\hero.jpg\"; Invoke-WebRequest -Uri $u -OutFile $out; \\(Get-Item $out\\).Length)",
+      "Bash(xxd)",
+      "PowerShell(Start-Process \"C:\\\\Users\\\\рз\\\\Downloads\\\\greystone-new\\\\index.html\"; Write-Output \"opened\")",
+      "mcp__claude_ai_Higgsfield__generate_video",
+      "PowerShell(Start-Process \"C:\\\\Users\\\\рз\\\\Downloads\\\\greystone-new\\\\index.html\"; Start-Process \"C:\\\\Users\\\\рз\\\\Downloads\\\\greystone-new\\\\projects.html\"; Write-Output \"opened index + projects\")",
+      "Bash(curl *)",
+      "Bash(npm -v)",
+      "Bash(npm ls *)",
+      "Bash(npx playwright *)",
+      "Bash(node discover.cjs)",
+      "Bash(node demo-script.cjs --rehearse)",
+      "Bash(node demo-script.cjs)",
+      "WebFetch(domain:go.2gis.com)",
+      "mcp__claude_ai_Netlify__netlify-deploy-services-updater"
+    ]
+  }
+}
